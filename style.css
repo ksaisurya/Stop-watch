@@ -1,0 +1,42 @@
+body{
+ display: flex;
+ flex-direction: column;
+    align-items: center;
+   background-color: rgb(227, 224, 219);
+   font-weight: bold;
+}
+#heading{
+ font-size: 4rem;   
+ color: rgb(151, 134, 134);
+}
+#content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border:5px solid;
+    background-color: white;
+    padding: 30px;
+    border-radius: 500px;
+}
+#display{
+    font-size: 4rem;
+    font-weight: bold;
+    color:rgb(77, 140, 80);
+    margin-bottom:20px ;
+}
+#con button{
+ font-size: 1.5rem;   
+font-weight: bold;
+padding: 10px 20px;
+margin:5px;
+border-radius:10px;
+cursor: pointer;
+color: aliceblue;
+
+}
+#startbtn{background-color: rgb(26, 224, 26);}
+#startbtn:hover{background-color: rgb(94, 235, 94);}
+#stopbtn{background-color: rgb(224, 26, 26);}
+#stopbtn:hover{background-color:rgb(245, 76, 76);}
+#resetbtn{background-color: rgb(25, 154, 210);}
+#resetbtn:hover{background-color: rgb(66, 185, 236);}
